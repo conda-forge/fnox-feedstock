@@ -1,5 +1,5 @@
 context:
-  version: "1.50.0"
+  version: "1.51.0"
 
 package:
   name: fnox
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/jdx/fnox/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c02b71ab4c10b0d464fba0dc6ddb20bec16ae67c61d029919b50d55d39d15c05
+  sha256: ebf321e7259fac335417ae336e19f9bdde6d5a6d982fd6e6279cf52b2526692e
 
 build:
   number: 0
